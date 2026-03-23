@@ -1,16 +1,29 @@
-## Hi there 👋
+# Faruk Doğan
 
-<!--
-**Farukdogan16/Farukdogan16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+Mathematical Engineering student with a strong interest in software development and problem solving.
+Currently focused on building a solid foundation in algorithms, data structures, and database systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+* **Languages:** C, C++, Python, SQL
+* **Concepts:** Data Structures, Algorithm Analysis, Database Design
+* **Tools:** Git, GitHub
+
+## Current Focus
+
+Python development
+Data Science & Data Analysis
+Working with libraries like Pandas & Matplotlib
+Improving skills in algorithms and data structures
+
+## Projects
+
+You can find my projects below, where I focus on writing clean and efficient code while continuously improving my technical skills.
+
+## Contact
+
+* LinkedIn: https://www.linkedin.com/in/faruk-dogan16/
+
+---
